@@ -5,6 +5,13 @@
 
 ## Stay up to date with our official social media announcements
 
+### 01.12.2026
+- Topic: UIID Issuer - Free Code Sample
+- Directory: /posts/2026/December/01
+- Description: ``` Spin up a zero-dependency Node.js proxy sandbox in 5 commands with the UIID v2.18 Issuer Program—anchoring identities permanently with an ISS prefix, keeping write keys off the browser, and staying privacy-first by default. #UIID #Web4 #LINKSPREED 
+• Blog Guide: https://blog.linkspreed.com/blog/become_a_uiid_issuer_in_5_minutes/
+• YouTube Video: http://www.youtube.com/watch?v=X61_nwLrDHM ```
+
 ### 30.11.2026
 - Topic: UIID v2.18
 - Directory: /posts/2026/November/30
