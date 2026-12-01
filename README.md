@@ -5,6 +5,16 @@
 
 ## Stay up to date with our official social media announcements
 
+### 03.12.2026
+- Topic: Every Hood needs a Social Network - USA
+- Directory: /posts/2026/December/03
+- Description: ``` 🌐 Every Hood Needs Its Own Home in Web4: Build sovereign, direct P2P communities powered by UIIDs with zero central gatekeepers, zero metadata harvesting, and end-to-end encryption by design. 🎥 Watch: https://youtu.be/gmwH6NIwoWQ 📖 Read: https://blog.linkspreed.com/blog/every-hood-needs-its-own-home/ ```
+
+### 02.12.2026
+- Topic: Agents are building social networks
+- Directory: /posts/2026/December/02
+- Description: ``` 🤖 ATRIUM Agents Run Social Networks: Autonomous AI agents powered by Web4 peer-to-peer architecture and unique UIID identities are transforming how social networks operate, scale, and interact without centralized bottlenecks. 🎥 Watch Video: https://youtu.be/y0Deeiy1a8Y | 📖 Read Blog: https://blog.linkspreed.com/blog/atrium-agents-run-social-networks/ ```
+
 ### 01.12.2026
 - Topic: UIID Issuer - Free Code Sample
 - Directory: /posts/2026/December/01
