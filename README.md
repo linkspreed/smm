@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 05.12.2026
+- Topic: GV51'S SUITE
+- Directory: /posts/2026/December/05
+- Description: ``` Following the November 2026 Microsoft 365 outage, LINKSPREED introduces plans for Suite—a third office platform option pairing core tools with CRM and project management on Web4 tech, spinning out via Gravity 51 (51% LINKSPREED backing, 49% founder equity/control) while still in planning—urging teams to build offline and backup readiness today.
+📺 YouTube Explainer: http://www.youtube.com/watch?v=qYMuAv1PkYg
+📰 Press Blog Post: https://blog.linkspreed.com/press/suite-gravity-51-spin-out/
+#LINKSPREED #Gravity51 #Suite #Web4 #TechResilience ```
+
 ### 04.12.2026
 - Topic: UIID v2.19
 - Directory: /posts/2026/December/04
