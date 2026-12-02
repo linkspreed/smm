@@ -5,6 +5,15 @@
 
 ## Stay up to date with our official social media announcements
 
+### 04.12.2026
+- Topic: UIID v2.19
+- Directory: /posts/2026/December/04
+- Description: ``` 🔐 UIID v2.19: Effortless App Login 🛠️
+Ditch tedious redirects, client secrets, and custom callbacks with UIID's Simple Login. Add pre-generated login code — starting from one line of HTML — across Hosted, Server (Go, Node.js, Python, PHP), and Front-end (PKCE) setups, with passwordless, local-first identity (device biometrics and zero-knowledge proofs) and customizable soft brutalism styling.
+📰 Release Blog https://blog.linkspreed.com/press/uiid-v219-simple-login-release/
+▶️ YouTube Video http://www.youtube.com/watch?v=Nd-r4k_3tUU
+#UIID #SimpleLogin #DevTools #Web4 #linkspreed ```
+
 ### 03.12.2026
 - Topic: Every Hood needs a Social Network - USA
 - Directory: /posts/2026/December/03
