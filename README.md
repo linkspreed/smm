@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 06.12.2026
+- Topic: UIID v2.20 Retro
+- Directory: /posts/2026/December/06
+- Description: ``` 🆔 Portable Identities with UIID v2.20 Alias Transfers: Move entire digital aliases—complete with history, keys, and mutual consent—without risky password sharing or starting from scratch as roles evolve across Web4. Backed by 24-hour expiration windows, 2FA verification, transfer locks, and owner-only deletion, it powers true digital ownership across individuals, teams, businesses, and communities. 🎥 Watch Video: http://www.youtube.com/watch?v=BgGkY59y3H0 | 📖 Read Press Release: https://blog.linkspreed.com/press/uiid-v2-20-alias-transfers/ ```
+
 ### 05.12.2026
 - Topic: GV51'S SUITE
 - Directory: /posts/2026/December/05
