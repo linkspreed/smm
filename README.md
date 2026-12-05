@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 07.12.2026
+- Topic: Agents build Social Networks
+- Directory: /posts/2026/December/07
+- Description: ``` 🌐 From Web4 Identity to Autonomous Action: Move past static browser windows and password fatigue into an era where software acts on your behalf with verified accountability, powered by local-first UIID identities, decentralized infrastructure, and community-owned social networks. 🎥 Watch: http://www.youtube.com/watch?v=zdDw8jBnZK0  |  📖 Read: https://blog.linkspreed.com/blog/web4-identity-to-action/ ```
+
 ### 06.12.2026
 - Topic: UIID v2.20 Retro
 - Directory: /posts/2026/December/06
