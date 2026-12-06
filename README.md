@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 09.12.2026
+- Topic: UIID
+- Directory: /posts/2026/December/09
+- Description: ``` 🛡️ Zero-Data Digital Identity with UIID: Linkspreed's research explores how local-first authentication, on-device biometrics, zero-knowledge proofs, and per-service aliases can verify access without collecting personal data or creating central data honeypots. 🎥 Watch the video: https://youtu.be/oZOQWq2pgBY?si=Fwb4qeoTDUBp1Z2k | 📖 Read the press release: https://blog.linkspreed.com/press/uiid-without-personal-data/ ```
+
 ### 08.12.2026
 - Topic: Everything MCP Server
 - Directory: /posts/2026/December/08
