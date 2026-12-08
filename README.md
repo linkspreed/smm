@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 11.12.2026
+- Topic: UIID v2.21 (Retro)Zero Zero
+- Directory: /posts/2026/December/11
+- Description: ``` 🆔 Forget-by-Design Sessions with UIID Zero Zero: Web apps don't have to hoard user data forever—UIID Zero Zero introduces temporary sessions with strict TTLs, per-user encryption, and truncated IP addresses so ephemeral data expires automatically and shrinks your liability footprint across Web4. 🎥 Watch the video: http://www.youtube.com/watch?v=quWu-QVNfrM | 📖 Read the blog post: https://blog.linkspreed.com/blog/uiid-zero-zero/ ```
+
 ### 10.12.2026
 - Topic: UIID v2.21 (Retro)
 - Directory: /posts/2026/December/10
