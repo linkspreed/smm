@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 10.12.2026
+- Topic: UIID v2.21 (Retro)
+- Directory: /posts/2026/December/10
+- Description: ``` 🔒 LINKSPREED UIID 2.21 Privacy Modes: Stop hoarding personal data and block bots without covert fingerprinting using explicit-consent checks, expiring sessions, and PII-free analytics built for Web4 privacy by design. 🎥 Watch: http://www.youtube.com/watch?v=vV5IMMhRJ2M  |  📖 Read: https://blog.linkspreed.com/press/uiid-version-2-21-release/ ```
+
 ### 09.12.2026
 - Topic: UIID
 - Directory: /posts/2026/December/09
