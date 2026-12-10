@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 13.12.2026
+- Topic: UIID First Shot Feature
+- Directory: /posts/2026/December/13
+- Description: ``` Frustrated with CAPTCHAs when automated traffic already outnumbers human requests? UIID's First Shot Feature (FSF) brings consent-first, privacy-respecting trust scoring (0–100) and nuanced verdicts for humans, bots, and AI agents.
+Blog: https://blog.linkspreed.com/blog/uiid-first-shot-feature/
+YouTube: http://www.youtube.com/watch?v=zhAbJl-WGlY
+#UIID #FSF #Linkspreed #Web4 ```
+
 ### 12.12.2026
 - Topic: UIID Zero PII
 - Directory: /posts/2026/December/12
