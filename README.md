@@ -5,6 +5,15 @@
 
 ## Stay up to date with our official social media announcements
 
+### 14.12.2026
+- Topic: UIID LINKSPREED Roadmap
+- Directory: /posts/2026/December/14
+- Description: ``` Support isn’t just an afterthought—it’s part of the product itself. 🛠️💡
+LINKSPREED rebuilt its help center from the ground up with 430+ plain-language articles, faster answers, and a continuous feedback loop so users, operators, and partners can find solutions quickly while the team focuses on complex challenges.
+🎥 YouTube Video: https://youtu.be/ljbhHDSVGC0
+📰 Press Post: https://blog.linkspreed.com/press/help-center-rebuild/
+#LINKSPREED #CustomerSupport #HelpCenter #ProductDevelopment #Tech ```
+
 ### 13.12.2026
 - Topic: UIID First Shot Feature
 - Directory: /posts/2026/December/13
