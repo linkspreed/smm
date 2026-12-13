@@ -5,6 +5,16 @@
 
 ## Stay up to date with our official social media announcements
 
+### 15.12.2026
+- Topic: UIID v2.22 (Retro)
+- Directory: /posts/2026/December/15
+- Description: ``` LINKSPREED UIID v2.22 is reshaping how organizations handle digital identity by uniting workforce IAM and customer CIAM in a single platform. Instead of juggling siloed databases, teams get a five-layer control plane (Directory, Authentication, Authorization, Lifecycle, and Governance), mutual user-controlled employee connections, seamless migration tools, and PKCE protection for OAuth and MCP integrations so AI agents can operate safely as first-class identities.
+📖 Read the full press release:
+https://blog.linkspreed.com/press/uiid-v2-22-enterprise-iam/
+▶️ Watch the YouTube explainer:
+http://www.youtube.com/watch?v=TTInCCCvpXA
+#IdentityManagement #CyberSecurity #LINKSPREED #UIID #EnterpriseTechnology ```
+
 ### 14.12.2026
 - Topic: UIID LINKSPREED Roadmap
 - Directory: /posts/2026/December/14
