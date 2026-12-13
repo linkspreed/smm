@@ -5,6 +5,15 @@
 
 ## Stay up to date with our official social media announcements
 
+### 16.12.2026
+- Topic: UIID IAM
+- Directory: /posts/2026/December/16
+- Description: ``` Attackers don’t always break in—often they just log in with stolen credentials. 🔐 That’s why central identity databases can become high-risk targets instead of a reliable perimeter.
+In this explainer on UIID (Universal Integrated Identity), we look at how a "Bring Your Own Identity" model shifts control back to the user with locally generated core IDs, unique aliases, zero-knowledge proofs, passkeys, and SAML 2.0 compatibility—without paying recurring per-user database rent.
+📺 Watch the YouTube Video: http://www.youtube.com/watch?v=qHBpCelWlsk
+📖 Read the Blog Post: https://blog.linkspreed.com/blog/uiid-bring-your-own-identity/
+#BringYourOwnIdentity #UIID #Web4 #Identity #Cybersecurit ```
+
 ### 15.12.2026
 - Topic: UIID v2.22 (Retro)
 - Directory: /posts/2026/December/15
