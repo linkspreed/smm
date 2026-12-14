@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 17.12.2026
+- Topic: AT Apps
+- Directory: /posts/2026/December/17
+- Description: ``` Own your digital home instead of renting space—turn your ATRIUM Web4 social network into a dedicated native app with zero coding, unified UIID login, and full data control across web, private links, internal rollouts, and Google Play.
+#ATRIUM #Web4 #SocialNetwork #AppDevelopment
+📰 Press Announcement: https://blog.linkspreed.com/press/atrium-native-app-pipeline/
+▶️ YouTube Explainer: https://youtu.be/2QNNdEU3SUk ```
+
 ### 16.12.2026
 - Topic: UIID IAM
 - Directory: /posts/2026/December/16
