@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 18.12.2026
+- Topic: KYA
+- Directory: /posts/2026/December/18
+- Description: ``` Autonomous AI agents are acting on their own, yet too many still run on shared credentials or employee logins with no clear owner. Know Your Agent (KYA) ties every agent to a verified person or organization so actions are auditable, revocable, and trustworthy—like with UIID.
+📖 Blog: https://blog.linkspreed.com/blog/kya-know-your-agent/
+🎬 YouTube: http://www.youtube.com/watch?v=SI6ejVbPuOI
+#KYA #AI #UIID #AgentIdentity ```
+
 ### 17.12.2026
 - Topic: AT Apps
 - Directory: /posts/2026/December/17
