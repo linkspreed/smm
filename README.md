@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 20.12.2026
+- Topic: ASIA 4.0
+- Directory: /posts/2026/December/20
+- Description: ``` Cross-border digital friction across Asia meets a new Web 4 blueprint in Linkspreed's Asia 4.0 initiative—combining privacy-first digital identity and custom community super apps, with Hong Kong as a strategic launchpad on the path toward 2030.
+👉 Blog / Press Release: https://blog.linkspreed.com/press/linkspreed-asia-expansion/
+▶️ YouTube Video: http://www.youtube.com/watch?v=ASA6wPJ2k60
+#Linkspreed #Asia40 #DigitalIdentity #Web4 #HongKong ```
+
 ### 19.12.2026
 - Topic: Build Your Own World With Web4
 - Directory: /posts/2026/December/19
