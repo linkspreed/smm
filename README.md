@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 22.12.2026
+- Topic: UIID Certificates
+- Directory: /posts/2026/December/22
+- Description: ``` Digital certificates shouldn't carry a life story or sweeping permissions—separating identity, key possession, and authorization keeps UIID and AI agents safe.
+▶️ YouTube Video: http://www.youtube.com/watch?v=pLhfXLPbovg
+📝 Blog Breakdown: https://blog.linkspreed.com/blog/uiid-digital-certificate-identity/
+#UIID #Web4 #DigitalIdentity #TechArchitecture ```
+
 ### 21.12.2026
 - Topic: UIID ZK
 - Directory: /posts/2026/December/21
