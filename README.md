@@ -5,6 +5,15 @@
 
 ## Stay up to date with our official social media announcements
 
+### 21.12.2026
+- Topic: UIID ZK
+- Directory: /posts/2026/December/21
+- Description: ``` Why share 20 personal details when you only need to prove one simple fact? 🔐✨
+Zero-knowledge proofs let you verify what matters—without oversharing personal data, creating extra copies, or getting tracked across sites. This explainer covers the magic cave analogy, ZK-SNARKs, ZK-STARKs, BBS signatures, real-world rollouts like EU age verification and Google's Longfellow, and where privacy tech still has limits.
+#PrivacyTech #DigitalIdentity #ZKProofs #Cybersecurity
+🎥 YouTube Video: https://youtu.be/ZAiqLypTODk
+📝 Blog Deep Dive: https://blog.linkspreed.com/blog/zero-knowledge-proofs-deep-dive/ ```
+
 ### 20.12.2026
 - Topic: ASIA 4.0
 - Directory: /posts/2026/December/20
