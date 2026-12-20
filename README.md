@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 23.12.2026
+- Topic: Web4 is infrastructure
+- Directory: /posts/2026/December/23
+- Description: ``` 🚀 Web4 Infrastructure & Agentic Social: Built on a seven-layer stack from edge compute and identity-based routing to self-hosted communities, Linkspreed's open Web4 foundation replaces centralized monopolies and passwords with verifiable UIID identity for people and autonomous agents — 🎥 YouTube: http://www.youtube.com/watch?v=cqkUcg97mRE || 📖 Blog: https://blog.linkspreed.com/blog/web4-infrastructure-developers/ ```
+
 ### 22.12.2026
 - Topic: UIID Certificates
 - Directory: /posts/2026/December/22
