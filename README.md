@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 24.12.2026
+- Topic: UIID App v1.2
+- Directory: /posts/2026/December/24
+- Description: ``` LINKSPREED just rolled out UIID v1.2 on Android — not just a routine update, but the privacy-first identity foundation behind its Web4 Super App strategy. Built for people, organizations, assets, and AI agents, it anchors shorter release cycles, shared building blocks, and the upcoming 2027 lineup (Vivo, Link by Vivo, Studio, LNS, Bridge, and The Everything Company).
+Release notes: https://blog.linkspreed.com/press/uiid-app-v1-2-android/
+YouTube explainer: http://www.youtube.com/watch?v=pvoQgLh63L0
+#LINKSPREED #UIID #Android #SuperApp #Web4 #TechUpdate ```
+
 ### 23.12.2026
 - Topic: Web4 is infrastructure
 - Directory: /posts/2026/December/23
