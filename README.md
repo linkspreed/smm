@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 25.12.2026
+- Topic: Digital Identity Trends in 2026
+- Directory: /posts/2026/December/25
+- Description: ``` Passwords, honeypots, and visual ID checks are hitting their limits, and digital identity is shifting fast toward cryptographic proof. This breakdown covers EU eIDAS 2.0 wallet timelines, decentralized identifiers, verifiable credentials, passkeys, and selective disclosure, plus accountable identities for AI agents and governance layers like UIID.
+#DigitalIdentity #AIAgents #DigitalWallets #Web4
+📄 READ THE BLOG POST https://blog.linkspreed.com/blog/digital-identity-2026-wallets-agents/
+▶️ WATCH THE YOUTUBE VIDEO http://www.youtube.com/watch?v=bsPCmM9mZIA ```
+
 ### 24.12.2026
 - Topic: UIID App v1.2
 - Directory: /posts/2026/December/24
