@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 26.12.2026
+- Topic: LINKSPREED Public Roadmap
+- Directory: /posts/2026/December/26
+- Description: ``` LINKSPREED replaced black-box software updates with a live, open-access public roadmap—giving users, partners, and developers real-time visibility into active work across products like UIID and ATRIUM, turning guesswork into daily progress.
+▶️ Video: http://www.youtube.com/watch?v=RjU9Rv1zqJY
+📰 Press Release: https://blog.linkspreed.com/press/linkspreed-public-roadmap-launch/
+#LINKSPREED #ProductRoadmap #BuildInPublic #TechCommunity ```
+
 ### 25.12.2026
 - Topic: Digital Identity Trends in 2026
 - Directory: /posts/2026/December/25
