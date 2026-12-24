@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 27.12.2026
+- Topic: UIID v2.23 (Retro)
+- Directory: /posts/2026/December/27
+- Description: ``` UIID v2.23 replaces shared passwords with device-based Certificate Authority login, using mutual TLS as two-way verification so private keys stay locked in device hardware while passkeys handle everyday browser sign-ins. It supports instant revocation, local-first privacy, and verifiable identities for APIs, devices, and agents.
+Read the press release: https://blog.linkspreed.com/press/uiid-v2-23-certificate-authority/
+Watch the YouTube video: https://www.youtube.com/watch?v=P6ESKbTtgsI
+#UIID #CertificateAuthority #MutualTLS #Cybersecurity #DigitalIdentity #Web4 ```
+
 ### 26.12.2026
 - Topic: LINKSPREED Public Roadmap
 - Directory: /posts/2026/December/26
