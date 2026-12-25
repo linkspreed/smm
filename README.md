@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 28.12.2026
+- Topic: UIID CA
+- Directory: /posts/2026/December/28
+- Description: ``` 🔑 UIID v2.23: Your Device Becomes Your Passwordless Login: UIID now acts as a global Certificate Authority for digital identity certificates, replacing fragile shared secrets with cryptographic proof of possession and zero-click mutual TLS (mTLS) authentication. Your private key stays locked securely on your device while any trusted service can verify your identity—or your AI agents'—instantly without phishing risks or password databases. 🎥 Watch: https://youtu.be/XL-JaflGmd8?si=-dm9BrAJYd_nPY_N  |  📖 Read: https://blog.linkspreed.com/blog/uiid-v2-23-certificate-authority/ ```
+
 ### 27.12.2026
 - Topic: UIID v2.23 (Retro)
 - Directory: /posts/2026/December/27
