@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 29.12.2026
+- Topic: Studio v4
+- Directory: /posts/2026/December/29
+- Description: ``` 🌐 Custom Web4 Communities with ATRIUM Web4 Studio V4: Linkspreed's public V4 release lets creators, brands, and teams turn a single prompt into a decentralized social network in roughly 30 seconds—backed by user-owned UIID identities, AI agents, and rapid changelogs so you keep full control over your audience and data. 🎥 Watch: https://youtu.be/dZb4_MJy-c4 | 📖 Read: https://blog.linkspreed.com/press/atrium-web4-studio-v4-launch/ ```
+
 ### 28.12.2026
 - Topic: UIID CA
 - Directory: /posts/2026/December/28
