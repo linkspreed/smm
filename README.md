@@ -5,6 +5,14 @@
 
 ## Stay up to date with our official social media announcements
 
+### 30.12.2026
+- Topic: Build a social network
+- Directory: /posts/2026/December/30
+- Description: ``` Stop renting your digital space and build a social platform that actually belongs to you. With organic reach on traditional platforms dropping to around 1.25%, creators and brands are paying tolls just to reach their own audience. This Web4 explainer breaks down how to move from an algorithmic feed to a real digital home: generating a baseline community in plain language, adding modular plugins with custom domains and decentralized identity, soft-launching with a core group, and building real ownership on AI-ready foundations.
+📖 Blog Guide https://blog.linkspreed.com/blog/build-your-own-social-platform/
+▶️ YouTube Video http://www.youtube.com/watch?v=xbKhzIM17Ng
+#Web4 #SocialNetwork #DigitalCreators #Startup #IndependentWeb ```
+
 ### 29.12.2026
 - Topic: Studio v4
 - Directory: /posts/2026/December/29
