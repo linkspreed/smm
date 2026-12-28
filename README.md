@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 31.12.2026
+- Topic: Social Network Ideas
+- Directory: /posts/2026/December/31
+- Description: ``` Custom Social Networks Over Noisy Feeds: Ditch algorithm-driven megafeeds and build purpose-built Web4 communities where real craft, trust, and ownership beat viral reach—powered by Linkspreed's Web4 Community tools without the heavy tech barrier. 🎥 Video: http://www.youtube.com/watch?v=VMI6WaVVp2E | 📖 Blog: https://blog.linkspreed.com/blog/web4-community-creative-networks/ ```
+
 ### 30.12.2026
 - Topic: Build a social network
 - Directory: /posts/2026/December/30
