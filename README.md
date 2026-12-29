@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 01.01.2027
+- Topic: Web4 Mega CLI
+- Directory: /posts/2027/January/01
+- Description: ``` Unified Web4 Control with LINKSPREED Mega CLI: Tame the 7-layer Web4 stack with one layer-aware terminal workflow, plan-before-apply dry runs, a 5-step lifecycle, and passwordless UIID security with scoped AI agent permissions ahead of the 2027 rollout. 🎥 Watch: https://youtu.be/dmWN2kK62wM  |  📖 Read: https://blog.linkspreed.com/press/mega-cli-web4-plan/ ```
+
 ### 31.12.2026
 - Topic: Social Network Ideas
 - Directory: /posts/2026/December/31
