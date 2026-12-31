@@ -5,8 +5,6 @@
 
 ## Stay up to date with our official social media announcements
 
-Stop renting outrage-driven feeds—own your community moderation on ATRIUM. ⚙️🚀
-
 ### 03.01.2027
 - Topic: KYA & Verifiable Accountability
 - Directory: /posts/2027/January/03
@@ -15,7 +13,7 @@ Stop renting outrage-driven feeds—own your community moderation on ATRIUM. ⚙
 ### 02.01.2027
 - Topic: Build your social network
 - Directory: /posts/2027/January/02
-- Description: ``` This walkthrough breaks down how to replace opaque platform rules with a 5-layer safety net: clear guidelines & onboarding, privacy-respecting UIID identity, a proportionate human response ladder, AI assistance (where humans keep final say), community feedback, and fair appeals—all built for Web4 ownership.
+- Description: ``` Stop renting outrage-driven feeds—own your community moderation on ATRIUM. ⚙️🚀 This walkthrough breaks down how to replace opaque platform rules with a 5-layer safety net: clear guidelines & onboarding, privacy-respecting UIID identity, a proportionate human response ladder, AI assistance (where humans keep final say), community feedback, and fair appeals—all built for Web4 ownership.
 ▶️ Watch the Video Walkthrough:
 http://www.youtube.com/watch?v=wS82p3K9Po8
 📖 Read the Full Guide:
