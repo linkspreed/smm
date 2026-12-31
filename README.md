@@ -7,6 +7,10 @@
 
 Stop renting outrage-driven feeds—own your community moderation on ATRIUM. ⚙️🚀
 
+### 03.01.2027
+- Topic: KYA & Verifiable Accountability
+- Directory: /posts/2027/January/03
+- Description: ``` 🤖🔐 Know Your Agent & Verifiable Accountability: Autonomous AI agents are exploding across the internet, yet borrowed credentials and generic service accounts create the "ghost agent" problem with zero auditability. Linkspreed's UIID Web4 stack tackles this with cryptographic agent passports, scoped permissions, instant revocation, and zero-knowledge privacy so accountability stays anchored to a real human owner without building a surveillance honeypot. 🎥 Watch Video: https://youtu.be/TITvHIsXyHY?si=BzdHcsglQ5DUI6nK  |  📖 Read Press Breakdown: https://blog.linkspreed.com/press/uiid-know-your-agent/ ```
 
 ### 02.01.2027
 - Topic: Build your social network
