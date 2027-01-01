@@ -5,6 +5,13 @@
 
 ## Stay up to date with our official social media announcements
 
+### 04.01.2027
+- Topic: UIID ID Verification Engine
+- Directory: /posts/2027/January/04
+- Description: ``` 🔐 Digital trust is moving past stitched-together vendor APIs. Linkspreed's UIID explainer breaks down how a unified identity verification engine and open marketplace can turn checks into reusable, privacy-first trust signals—sharing narrow answers instead of raw documents across regions like the US and Asia, with a 5-stage rollout toward ecosystems like Atrium. #UIID #Web4 #DigitalIdentity #ZeroKnowledge #Linkspreed
+▶️ Video Explainer: https://youtu.be/hoHEwgDgBcY
+📄 Press Release: https://blog.linkspreed.com/press/uiid-identity-verification-engine-marketplace/ ```
+
 ### 03.01.2027
 - Topic: KYA & Verifiable Accountability
 - Directory: /posts/2027/January/03
