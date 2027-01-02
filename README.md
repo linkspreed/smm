@@ -5,6 +5,11 @@
 
 ## Stay up to date with our official social media announcements
 
+### 05.01.2027
+- Topic: ATRIUM Full Ecosystem
+- Directory: /posts/2027/January/05
+- Description: ``` ⚡ ATRIUM Full Ecosystem Expansion: Linkspreed evolves ATRIUM from a single-prompt social network builder into a modular Web4 ecosystem with custom domains, plug-and-play plugins, AI agents, and passwordless UIID identity so communities keep full sovereignty. 🎥 Watch: http://www.youtube.com/watch?v=yY-sL5_ZS00 | 📖 Read: https://blog.linkspreed.com/press/atrium-full-ecosystem-social-apps/ ```
+
 ### 04.01.2027
 - Topic: UIID ID Verification Engine
 - Directory: /posts/2027/January/04
